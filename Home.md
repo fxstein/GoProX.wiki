@@ -46,6 +46,14 @@ it will create an output like
 
 ```e5b3332f3324b1c2ea5b164d6c0b3959115229656b41110928df0aa4b6db22c8  GoProX-00.11.00.tar.gz```
 
+Alternatively the sh256 can be calculated directly from the URL via
+
+```curl -sL "https://github.com/fxstein/GoProX/archive/refs/tags/v00.11.00.tar.gz" | shasum -a 256```
+
+it will create an output like
+
+```e5b3332f3324b1c2ea5b164d6c0b3959115229656b41110928df0aa4b6db22c8  -```
+
 ## Push to homebrew
 
 In order to make that release available via homebrew, modify the home brew tap at `[homebrew-fxstein](https://github.com/fxstein/homebrew-fxstein)/Formula/goprox.rb`
