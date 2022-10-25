@@ -36,23 +36,20 @@ release (see prior releases) and add the full changelog with the following link 
 
 ```**Full Changelog**: https://github.com/fxstein/GoProX/compare/v00.10.00...v00.11.00```
 
-Create and publish the release. Once complete download the latest tarball `https://github.com/fxstein/GoProX/archive/refs/tags/v00.11.00.tar.gz`
+Create and publish the release. 
 
-Once downloaded calculated the SHA 256 via the following command
+As of v00.15.00+ there is now a github action in places that automatically calculated the sha256 for every published
+release.
 
-```shasum -a 256 GoProX-00.11.00.tar.gz```
+Alternatively you can calculate the sha256 manually like this
 
-it will create an output like
-
-```e5b3332f3324b1c2ea5b164d6c0b3959115229656b41110928df0aa4b6db22c8  GoProX-00.11.00.tar.gz```
-
-Alternatively the sh256 can be calculated directly from the URL via
-
-```curl -sL "https://github.com/fxstein/GoProX/archive/refs/tags/v00.11.00.tar.gz" | shasum -a 256```
+```
+curl -sL "https://github.com/fxstein/GoProX/archive/refs/tags/v00.11.00.tar.gz" | shasum -a 256 | cut -d " " -f 1
+```
 
 it will create an output like
 
-```e5b3332f3324b1c2ea5b164d6c0b3959115229656b41110928df0aa4b6db22c8  -```
+```e5b3332f3324b1c2ea5b164d6c0b3959115229656b41110928df0aa4b6db22c8```
 
 ## Push to homebrew
 
