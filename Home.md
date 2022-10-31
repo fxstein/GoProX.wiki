@@ -39,7 +39,7 @@ release (see prior releases) and add the full changelog with the following link 
 Create and publish the release. 
 
 As of v00.15.00+ there is now a github action in places that automatically calculated the sha256 for every published
-release.
+release. [goprox release action](https://github.com/fxstein/GoProX/actions/workflows/release.yml)
 
 Alternatively you can calculate the sha256 manually like this
 
@@ -63,3 +63,10 @@ Modify the URL and sha256 (with the one we calculated above)
 ```
 
 Once committed and pushed upgrade or reinstall goprox via homebrew.
+
+# Design Principles
+
+Here is a list of best practices to consider:
+
+* [Command Line Interface Guidelines](https://clig.dev)
+* [GitHub flow](https://docs.github.com/en/get-started/quickstart/github-flow)
