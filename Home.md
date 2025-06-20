@@ -10,6 +10,8 @@ Once cloned to the development system, run
 
 It creates a link from the current git version in `/usr/local/bin` for development and testing purposes
 
+**Tip:** To avoid entering your password every time you install or uninstall, see [Passwordless Sudo for GoProX Install/Uninstall Scripts](./passwordless-sudo.md).
+
 In addition, goprox has a small test suite built into the repository with various image and video files to 
 run its processing against. Simply run
 
@@ -43,8 +45,7 @@ release. [goprox release action](https://github.com/fxstein/GoProX/actions/workf
 
 Alternatively you can calculate the sha256 manually like this
 
-```
-curl -sL "https://github.com/fxstein/GoProX/archive/refs/tags/v00.11.00.tar.gz" | shasum -a 256 | cut -d " " -f 1
+```curl -sL "https://github.com/fxstein/GoProX/archive/refs/tags/v00.11.00.tar.gz" | shasum -a 256 | cut -d " " -f 1
 ```
 
 it will create an output like
@@ -70,3 +71,4 @@ Here is a list of best practices to consider:
 
 * [Command Line Interface Guidelines](https://clig.dev)
 * [GitHub flow](https://docs.github.com/en/get-started/quickstart/github-flow)
+
