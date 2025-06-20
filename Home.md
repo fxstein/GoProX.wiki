@@ -10,7 +10,7 @@ Once cloned to the development system, run
 
 It creates a link from the current git version in `/usr/local/bin` for development and testing purposes
 
-**Tip:** To avoid entering your password every time you install or uninstall, see [Passwordless Sudo for GoProX Install/Uninstall Scripts](./passwordless-sudo.md).
+**Tip:** To avoid entering your password every time you install or uninstall, see [Passwordless Sudo for GoProX Install/Uninstall Scripts](passwordless-sudo).
 
 In addition, goprox has a small test suite built into the repository with various image and video files to 
 run its processing against. Simply run
