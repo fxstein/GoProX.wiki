@@ -11,7 +11,7 @@ To streamline development, you can enable passwordless `sudo` for just the GoPro
 
 2. **Add a sudoers rule for your user and repo path:**  
    Run the following command, replacing the placeholders with your actual values:
-   ```sh
+   ```zsh
    echo "<your-username> ALL=(ALL) NOPASSWD: <absolute-path-to-your-goprox-repo>/uninstall_fromsource
    <your-username> ALL=(ALL) NOPASSWD: <absolute-path-to-your-goprox-repo>/install_fromsource" | sudo tee /etc/sudoers.d/goprox > /dev/null
    sudo visudo -c
@@ -24,7 +24,7 @@ To streamline development, you can enable passwordless `sudo` for just the GoPro
      ```
 
 3. **Test it:**
-   ```sh
+   ```zsh
    sudo <absolute-path-to-your-goprox-repo>/uninstall_fromsource
    sudo <absolute-path-to-your-goprox-repo>/install_fromsource
    ```
