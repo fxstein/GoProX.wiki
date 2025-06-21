@@ -7,7 +7,7 @@ tools to simplify the process.
 Once cloned to the development system, run:
 
 ```zsh
-sudo ./install_fromsource
+sudo ./scripts/install-fromsource.zsh
 ```
 
 This creates a link from the current git version in your repo to your system's executable path (typically `/opt/homebrew/bin` on Apple Silicon Macs, or `/usr/local/bin` on Intel Macs and Linux) for development and testing purposes.
@@ -26,7 +26,7 @@ This will execute the embedded tests and compare the outputs against the previou
 Once the development link needs to be removed (e.g., for testing the homebrew package), simply run:
 
 ```zsh
-sudo ./uninstall_fromsource
+sudo ./scripts/uninstall-fromsource.zsh
 ```
 
 # Packaging and releasing a new version
